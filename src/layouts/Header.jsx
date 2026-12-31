@@ -16,7 +16,6 @@ const Header = () => {
             <Link to={"/"}>
             <Image imgSrc={logo} />
             </Link>
-            <FcCamera className={"text-2xl"}/>
           </div>
           <div className="">
             <ul>
